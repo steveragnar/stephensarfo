@@ -1,0 +1,73 @@
+/* CSS Document */
+
+body {
+	background: #6f6f6f;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	margin: 0;
+	padding: 20px;
+}
+
+#wrapper {
+	width: 800px;
+	background: #eee7c9;
+	margin: 0 auto;
+	border: 1px solid #555;
+	padding: 1px;
+}
+
+#header {
+    background-image: url(../img/header.jpg);
+    position: absolute;
+    top: 0px;
+	color: #fff;
+	position: relative;
+}
+
+#header img {
+	width: 100%;
+	display: block;
+}
+
+#header h1 {
+  	letter-spacing: 3px;
+	font-size: 22px;
+}
+
+#header h2 {
+	margin: 0 10px 10px 10px;
+	font-size: 12px;
+}
+
+#content {
+	float: left;
+	width: 70%;
+	padding: 10px;
+}
+
+#sidebar {
+	float: right;
+	width: 24%;
+	background: #d4b048;
+	padding: 10px;
+	font-size: 13px;
+}
+
+#sidebar h4 {
+	background: #4d4d4d;
+	color: white;
+	margin: 0 0 10px 0;
+	padding: 5px;
+	font-size: 14px;
+}
+
+#footer {
+	clear: both;
+	background: #666245;
+	color: white;
+	text-align: center;
+	font-size: 12px;
+	padding: 6px;
+	margin-top: 10px;
+}
+/* CSS Document */
